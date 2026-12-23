@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shmlanaly.github.io/alzaeem-tools/sitemap.xml
